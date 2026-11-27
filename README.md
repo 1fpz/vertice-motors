@@ -307,11 +307,12 @@ vercel --prod
 
 ### GitHub Pages
 
-O workflow `.github/workflows/deploy.yml` publica a `main` automaticamente.
+O workflow `.github/workflows/deploy.yml` está disponível para execução manual, para não falhar em repositórios que ainda não ativaram o Pages.
 
 1. Em **Settings → Pages**, selecione source **GitHub Actions**.
 2. Opcional: defina `VITE_WHATSAPP_NUMBER` em **Settings → Secrets and variables → Actions → Variables**.
-3. O workflow calcula `VITE_BASE` e `VITE_SITE_URL` para Pages de projeto ou de organização.
+3. Em **Actions → Deploy to GitHub Pages → Run workflow**.
+4. O workflow calcula `VITE_BASE` e `VITE_SITE_URL` para Pages de projeto ou de organização.
 
 ### Outros provedores
 
