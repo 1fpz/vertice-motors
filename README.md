@@ -117,7 +117,7 @@ Capturas reais da aplicação em execução.
 - `sitemap.xml`, `robots.txt` e `404.html` gerados no pós-build.
 - Rotas com **lazy loading** e fallback de carregamento.
 - Imagens **WebP responsivas** em três larguras, com LQIP e `srcset`.
-- Fontes locais via Fontsource — sem requisições a terceiros.
+- Fontes locais via Fontsource sem requisições a terceiros.
 - Acessibilidade: skip link, foco visível, diálogos nativos, labels reais, navegação por teclado e anúncio de mudança de rota.
 - `prefers-reduced-motion`, contraste e áreas de toque revisadas.
 
