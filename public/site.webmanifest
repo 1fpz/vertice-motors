@@ -1,0 +1,17 @@
+{
+  "name": "Vértice Motors",
+  "short_name": "Vértice",
+  "description": "Curadoria de carros de performance e coleção em São Paulo.",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#f4f1ea",
+  "theme_color": "#121210",
+  "icons": [
+    {
+      "src": "./favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    }
+  ]
+}
