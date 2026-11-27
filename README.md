@@ -177,8 +177,8 @@ O site abre em **http://localhost:5173**.
 | `npm run preview`      | Preview local do build.                                                             |
 | `npm run typecheck`    | `tsc --noEmit`.                                                                     |
 | `npm run lint`         | ESLint em todo o projeto.                                                           |
-| `npm test`             | Vitest em modo watch.                                                               |
-| `npm test -- --run`    | Vitest uma vez, ideal para CI.                                                      |
+| `npm test`             | Vitest uma vez, ideal para CI.                                                      |
+| `npm run test:watch`   | Vitest em modo watch.                                                               |
 | `npm run format`       | Prettier em todo o projeto.                                                         |
 | `npm run format:check` | Confere a formatação sem alterar arquivos.                                          |
 | `npm run images`       | Regenera as imagens responsivas a partir de `.tmp-shots`.                           |
