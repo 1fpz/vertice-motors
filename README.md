@@ -32,7 +32,7 @@
 
 A **Vértice Motors** é uma marca fictícia de curadoria de carros de performance criada para demonstrar como um site de concessionária premium pode ser: editorial, rápido, acessível e funcional de ponta a ponta.
 
-O projeto cobre a jornada completa de um cliente — descoberta, comparação, simulação, contato e avaliação do usado com identidade visual própria, conteúdo em português e integração real com WhatsApp. Todos os fluxos funcionam: não há botões decorativos.
+O projeto cobre a jornada completa de um cliente, descoberta, comparação, simulação, contato e avaliação do usado com identidade visual própria, conteúdo em português e integração real com WhatsApp. Todos os fluxos funcionam: não há botões decorativos.
 
 > **Demonstração:** marca, acervo, preços, depoimentos e dados institucionais são fictícios. Antes de publicar, substitua o número de WhatsApp placeholder em `VITE_WHATSAPP_NUMBER`.
 
@@ -83,7 +83,7 @@ Capturas reais da aplicação em execução.
 - Busca por marca, modelo e versão.
 - Filtros de marca, carroceria, combustível, câmbio, faixa de preço, ano e quilometragem.
 - Ordenação por relevância, preço, ano e km.
-- **Estado dos filtros na URL** — links compartilháveis e navegação com voltar/avançar.
+- **Estado dos filtros na URL**  links compartilháveis e navegação com voltar/avançar.
 - Favoritos em `localStorage`, com contador no header e página dedicada.
 - **Comparativo de até 3 carros** em drawer lateral, com destaque das diferenças.
 
