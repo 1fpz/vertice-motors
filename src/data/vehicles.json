@@ -1,0 +1,634 @@
+[
+  {
+    "id": "audi-rs7",
+    "slug": "audi-rs7-sportback-2024",
+    "brand": "Audi",
+    "model": "RS7 Sportback",
+    "version": "4.0 TFSI V8 Quattro",
+    "year": 2024,
+    "modelYear": 2024,
+    "price": 1149000,
+    "km": 9800,
+    "body": "Sportback",
+    "fuel": "Gasolina",
+    "transmission": "Automático",
+    "drivetrain": "Integral",
+    "color": "Branco Geada",
+    "engine": "4.0 V8 biturbo",
+    "power": 630,
+    "torque": 86.7,
+    "acceleration": 3.4,
+    "topSpeed": 305,
+    "doors": 4,
+    "seats": 5,
+    "images": [
+      {
+        "base": "audi-rs7-1",
+        "alt": "Audi RS7 Sportback branco em estrada de montanha ao entardecer"
+      },
+      {
+        "base": "audi-rs7-2",
+        "alt": "Detalhe do farol Matrix LED do Audi RS7"
+      }
+    ],
+    "badges": ["Destaque", "Recém-chegado"],
+    "featured": true,
+    "arrival": "2026-11-18",
+    "summary": "Um sedã que esconde um supercarro. 630 cv, tração integral e o ronco discreto de quem não precisa provar nada.",
+    "description": [
+      "Este RS7 chegou em março e ficou pouco mais de oito meses com o primeiro dono. As revisões estão carimbadas na Audi Center Vila Olímpia, o conjunto de pneus foi trocado há 3 mil km e o laudo cautelar não aponta nenhum apontamento estrutural. O pacote Dynamic Plus veio de fábrica, com suspensão pneumática e eixo traseiro direcional.",
+      "A configuração é discreta de propósito: Branco Geada, interior preto com costura cinza e nenhum adesivo. Quem conhece o carro percebe o que ele é pelo som do V8 e pelos freios carbono-cerâmicos. Quem não conhece, vê só um Audi grande. É exatamente esse contraste que faz o RS7 funcionar no dia a dia."
+    ],
+    "features": [
+      "Pacote Dynamic Plus",
+      "Freios carbono-cerâmicos",
+      "Suspensão pneumática adaptativa",
+      "Eixo traseiro direcional",
+      "Bancos esportivos ventilados",
+      "Head-up display",
+      "Som Bang & Olufsen 3D",
+      "Faróis Matrix LED com laser",
+      "Teto solar panorâmico",
+      "Assistente de condução adaptativo",
+      "Escapamento esportivo RS",
+      "Rodas forjadas de 22 polegadas"
+    ],
+    "warranty": "12 meses de garantia Vértice"
+  },
+  {
+    "id": "amg-gt",
+    "slug": "mercedes-amg-gt-63-s-2023",
+    "brand": "Mercedes-AMG",
+    "model": "GT 63 S",
+    "version": "4.0 V8 Biturbo 4MATIC+",
+    "year": 2023,
+    "modelYear": 2023,
+    "price": 1289000,
+    "km": 14200,
+    "body": "Cupê",
+    "fuel": "Gasolina",
+    "transmission": "Automático de dupla embreagem",
+    "drivetrain": "Integral",
+    "color": "Solarbeam Yellow",
+    "engine": "4.0 V8 biturbo",
+    "power": 585,
+    "torque": 81.6,
+    "acceleration": 3.2,
+    "topSpeed": 318,
+    "doors": 2,
+    "seats": 2,
+    "images": [
+      {
+        "base": "amg-gt-1",
+        "alt": "Mercedes-AMG GT amarelo em movimento em uma avenida"
+      }
+    ],
+    "badges": ["Destaque"],
+    "featured": true,
+    "arrival": "2026-11-12",
+    "summary": "O cupê que mistura 585 cv com conforto de estrada. Único dono, histórico completo e uma cor que não passa despercebida.",
+    "description": [
+      "O Solarbeam Yellow não é para todo mundo, e é justamente por isso que este GT 63 S existe. Único dono, 14 mil km, sempre em garagem. O escapamento esportivo AMG foi mantido original, sem alterações de som ou mapa. A revisão dos 15 mil km já está agendada e incluída na negociação.",
+      "Por dentro, o pacote de couro Nappa preto com costura amarela acompanha o exterior sem exagerar. Os bancos são aquecidos e ventilados, e o head-up display projeta as informações essenciais sem tirar os olhos da estrada. Um cupê de 585 cv que ainda sabe ser confortável no trânsito da Faria Lima."
+    ],
+    "features": [
+      "Pacote de couro Nappa",
+      "Bancos aquecidos e ventilados",
+      "Head-up display",
+      "Som Burmester High-End",
+      "Escapamento esportivo AMG",
+      "Suspensão AMG Ride Control",
+      "Diferencial traseiro eletrônico",
+      "Freios compostos de alta performance",
+      "Câmera 360 graus",
+      "Assistente de estacionamento",
+      "Rodas AMG forjadas de 21 polegadas",
+      "Teto em fibra de carbono"
+    ],
+    "warranty": "12 meses de garantia Vértice"
+  },
+  {
+    "id": "bmw-m4",
+    "slug": "bmw-m4-competition-2024",
+    "brand": "BMW",
+    "model": "M4 Competition",
+    "version": "3.0 TwinPower Turbo",
+    "year": 2024,
+    "modelYear": 2024,
+    "price": 789900,
+    "km": 7400,
+    "body": "Cupê",
+    "fuel": "Gasolina",
+    "transmission": "Automático",
+    "drivetrain": "Traseira",
+    "color": "Azul Marina",
+    "engine": "3.0 I6 biturbo",
+    "power": 510,
+    "torque": 66.3,
+    "acceleration": 3.5,
+    "topSpeed": 290,
+    "doors": 2,
+    "seats": 4,
+    "images": [
+      {
+        "base": "bmw-m4-1",
+        "alt": "BMW M4 Competition azul estacionado em uma rua arborizada"
+      }
+    ],
+    "badges": ["Recém-chegado"],
+    "featured": true,
+    "arrival": "2026-11-20",
+    "summary": "A configuração que todo mundo procura: Azul Marina, bancos M Carbon e garantia de fábrica até 2027.",
+    "description": [
+      "O M4 Competition é o carro que muita gente compra por impulso e vende em seis meses. Este está com o primeiro dono desde zero, 7.400 km e a configuração que faz diferença: Azul Marina, bancos M Carbon, freios M Compound e escapamento M Performance. Nada foi mexido fora da concessionária.",
+      "A garantia de fábrica vai até março de 2027. O laudo cautelar é recente e o histórico de revisões está completo. Se você procura um M4 para usar todos os dias, este é o tipo de unidade que vale a pena ver de perto antes que apareça outro."
+    ],
+    "features": [
+      "Bancos M Carbon",
+      "Freios M Compound",
+      "Escapamento M Performance",
+      "Teto em fibra de carbono",
+      "Suspensão adaptativa M",
+      "Diferencial M ativo",
+      "Head-up display M",
+      "Som Harman Kardon",
+      "Bancos aquecidos",
+      "Assistente de condução Plus",
+      "Rodas M forjadas de 19 e 20 polegadas",
+      "Faróis laser adaptativos"
+    ],
+    "warranty": "Garantia de fábrica até março de 2027"
+  },
+  {
+    "id": "panamera",
+    "slug": "porsche-panamera-turbo-s-e-hybrid-2023",
+    "brand": "Porsche",
+    "model": "Panamera Turbo S E-Hybrid",
+    "version": "4.0 V8 + Motor Elétrico",
+    "year": 2023,
+    "modelYear": 2023,
+    "price": 1349000,
+    "km": 18600,
+    "body": "Sedã",
+    "fuel": "Híbrido",
+    "transmission": "Automático de dupla embreagem",
+    "drivetrain": "Integral",
+    "color": "Preto Jet",
+    "engine": "4.0 V8 biturbo + elétrico",
+    "power": 700,
+    "torque": 88.5,
+    "acceleration": 3.2,
+    "topSpeed": 315,
+    "doors": 4,
+    "seats": 4,
+    "images": [
+      {
+        "base": "panamera-1",
+        "alt": "Porsche Panamera preto em uma rodovia ao amanhecer"
+      }
+    ],
+    "badges": ["Última unidade"],
+    "featured": false,
+    "arrival": "2026-10-30",
+    "summary": "700 cv, modo elétrico para o dia a dia e um interior que faz qualquer viagem parecer curta.",
+    "description": [
+      "Um Panamera Turbo S E-Hybrid faz duas coisas muito bem: viajar 600 km sem cansar e acelerar como um esportivo. Este exemplar é 2023, com 18.600 km, teto panorâmico, som Burmester e pacote de assistência de condução. As baterias estão com saúde de 96%, verificadas na concessionária.",
+      "O carro foi usado como segundo carro da família, sempre em garagem coberta. A pintura preta está impecável, sem retoques, e os pneus têm mais de 80% de vida útil. A documentação está pronta para transferência e aceitamos troca por um carro de menor valor."
+    ],
+    "features": [
+      "Teto panorâmico",
+      "Som Burmester 3D",
+      "Bancos com massagem e ventilação",
+      "Suspensão pneumática adaptativa",
+      "Eixo traseiro direcional",
+      "Modo elétrico de até 50 km",
+      "Head-up display",
+      "Assistente de condução Porsche InnoDrive",
+      "Câmera 360 graus",
+      "Freios cerâmicos PCCB",
+      "Rodas de 21 polegadas",
+      "Escapamento esportivo"
+    ],
+    "warranty": "12 meses de garantia Vértice"
+  },
+  {
+    "id": "mclaren-720s",
+    "slug": "mclaren-720s-spider-2022",
+    "brand": "McLaren",
+    "model": "720S Spider",
+    "version": "4.0 V8 Biturbo",
+    "year": 2022,
+    "modelYear": 2022,
+    "price": 3490000,
+    "km": 5100,
+    "body": "Conversível",
+    "fuel": "Gasolina",
+    "transmission": "Automático de dupla embreagem",
+    "drivetrain": "Traseira",
+    "color": "Branco Silica",
+    "engine": "4.0 V8 biturbo",
+    "power": 720,
+    "torque": 78.4,
+    "acceleration": 2.9,
+    "topSpeed": 341,
+    "doors": 2,
+    "seats": 2,
+    "images": [
+      {
+        "base": "mclaren-1",
+        "alt": "McLaren 720S branco em uma estrada de terra ao entardecer"
+      }
+    ],
+    "badges": ["Coleção"],
+    "featured": false,
+    "arrival": "2026-10-22",
+    "summary": "5.100 km, capota de carbono e um chassi que parece ler a estrada antes de você. Uma unidade de coleção para usar.",
+    "description": [
+      "Um 720S Spider com 5.100 km e dois donos é quase uma raridade. Este exemplar está impecável, com pintura Branco Silica, interior em couro preto e capota em excelente estado. A revisão anual foi feita na McLaren São Paulo em agosto, com todos os itens documentados.",
+      "A ficha técnica dispensa apresentações: 720 cv, 0 a 100 em 2,9 s e um chassi de fibra de carbono que faz o carro parecer menor do que é. O laudo cautelar está disponível para consulta e a entrega pode ser feita em qualquer estado, com transporte fechado incluso na negociação."
+    ],
+    "features": [
+      "Capota rígida retrátil em carbono",
+      "Chassi Monocage II em fibra de carbono",
+      "Suspensão Proactive Chassis Control II",
+      "Freios carbono-cerâmicos",
+      "Bancos esportivos em couro",
+      "Som Bowers & Wilkins",
+      "Câmera de ré e sensores",
+      "Elevador do nariz",
+      "Rodas forjadas de 20 polegadas",
+      "Escapamento esportivo",
+      "Pacote de carbono exterior",
+      "Cobertura veicular incluída"
+    ],
+    "warranty": "12 meses de garantia Vértice"
+  },
+  {
+    "id": "huracan",
+    "slug": "lamborghini-huracan-evo-2021",
+    "brand": "Lamborghini",
+    "model": "Huracán EVO",
+    "version": "5.2 V10",
+    "year": 2021,
+    "modelYear": 2021,
+    "price": 2790000,
+    "km": 11300,
+    "body": "Cupê",
+    "fuel": "Gasolina",
+    "transmission": "Automático de dupla embreagem",
+    "drivetrain": "Integral",
+    "color": "Giallo Inti",
+    "engine": "5.2 V10 aspirado",
+    "power": 640,
+    "torque": 61.2,
+    "acceleration": 2.9,
+    "topSpeed": 325,
+    "doors": 2,
+    "seats": 2,
+    "images": [
+      {
+        "base": "huracan-1",
+        "alt": "Lamborghini Huracán amarelo em uma rua de paralelepípedos"
+      }
+    ],
+    "badges": ["Coleção"],
+    "featured": false,
+    "arrival": "2026-11-05",
+    "summary": "O último V10 aspirado da Lamborghini. Primeiro dono, 11.300 km e revisões todas na concessionária.",
+    "description": [
+      "O Huracán EVO é o último V10 aspirado da Lamborghini, e isso já basta. Este 2021 tem 11.300 km, primeiro dono e revisões na concessionária. A cor Giallo Inti é de fábrica, não é envelopamento, e o interior em Alcantara preto está sem marcas de uso.",
+      "O carro tem escapamento esportivo original, câmera de ré e sensor de elevação do nariz, itens que fazem diferença no dia a dia de São Paulo. A troca por outro esportivo é bem-vinda, e o financiamento pode chegar a 60 meses com entrada de 30%."
+    ],
+    "features": [
+      "Motor V10 aspirado",
+      "Interior em Alcantara",
+      "Escapamento esportivo original",
+      "Sensor de elevação do nariz",
+      "Câmera de ré",
+      "Suspensão magnética",
+      "Direção nas quatro rodas",
+      "Freios carbono-cerâmicos",
+      "Bancos esportivos com aquecimento",
+      "Rodas de 20 polegadas",
+      "Pintura Giallo Inti de fábrica",
+      "Cobertura veicular incluída"
+    ],
+    "warranty": "12 meses de garantia Vértice"
+  },
+  {
+    "id": "g63",
+    "slug": "mercedes-amg-g-63-2023",
+    "brand": "Mercedes-AMG",
+    "model": "G 63",
+    "version": "4.0 V8 Biturbo",
+    "year": 2023,
+    "modelYear": 2023,
+    "price": 1699000,
+    "km": 21400,
+    "body": "SUV",
+    "fuel": "Gasolina",
+    "transmission": "Automático",
+    "drivetrain": "Integral",
+    "color": "Preto Obsidiana",
+    "engine": "4.0 V8 biturbo",
+    "power": 585,
+    "torque": 86.7,
+    "acceleration": 4.5,
+    "topSpeed": 220,
+    "doors": 5,
+    "seats": 5,
+    "images": [
+      {
+        "base": "g63-1",
+        "alt": "Mercedes-AMG G 63 preto estacionado em uma rua de paralelepípedos"
+      }
+    ],
+    "badges": ["Destaque"],
+    "featured": true,
+    "arrival": "2026-11-08",
+    "summary": "Único dono, 21.400 km e o pacote Night completo. O SUV que virou item de coleção sem perder a brutalidade.",
+    "description": [
+      "G 63 é um carro que dispensa justificativa. Este 2023 está com 21.400 km, único dono, pintura preta original e interior em couro Nappa vermelho. O pacote AMG Night inclui detalhes escurecidos e rodas de 22 polegadas, todos sem ralados.",
+      "O histórico é completo, com revisões na Mercedes-Benz e laudo cautelar sem apontamentos. Os pneus foram trocados há 2 mil km. Aceitamos troca por sedãs e SUVs de menor valor, com avaliação feita aqui no showroom."
+    ],
+    "features": [
+      "Pacote AMG Night",
+      "Interior em couro Nappa vermelho",
+      "Bancos com massagem e ventilação",
+      "Som Burmester",
+      "Suspensão adaptativa",
+      "Bloqueio de diferencial triplo",
+      "Escape esportivo AMG",
+      "Câmera 360 graus",
+      "Teto solar",
+      "Rodas de 22 polegadas",
+      "Assistente de condução",
+      "Ganchos de reboque originais"
+    ],
+    "warranty": "12 meses de garantia Vértice"
+  },
+  {
+    "id": "ferrari-488",
+    "slug": "ferrari-488-gtb-2019",
+    "brand": "Ferrari",
+    "model": "488 GTB",
+    "version": "3.9 V8 Biturbo",
+    "year": 2019,
+    "modelYear": 2019,
+    "price": 2590000,
+    "km": 9200,
+    "body": "Cupê",
+    "fuel": "Gasolina",
+    "transmission": "Automático de dupla embreagem",
+    "drivetrain": "Traseira",
+    "color": "Rosso Corsa",
+    "engine": "3.9 V8 biturbo",
+    "power": 670,
+    "torque": 77.5,
+    "acceleration": 3.0,
+    "topSpeed": 330,
+    "doors": 2,
+    "seats": 2,
+    "images": [
+      {
+        "base": "ferrari-1",
+        "alt": "Ferrari 488 vermelha em uma rua ao pôr do sol"
+      }
+    ],
+    "badges": ["Coleção"],
+    "featured": false,
+    "arrival": "2026-10-15",
+    "summary": "Rosso Corsa, 9.200 km e histórico completo na Ferrari. Um 488 para dirigir, não para deixar parado.",
+    "description": [
+      "Um 488 GTB 2019 com 9.200 km e dois donos é o tipo de carro que aparece pouco. Este exemplar está em Rosso Corsa, com interior em couro bege e pinças amarelas. A revisão de 2025 foi feita na Ferrari São Paulo, com troca de fluidos e revisão dos itens de desgaste conforme o manual.",
+      "O laudo cautelar é recente e o carro nunca teve sinistro registrado. A entrega inclui capa, carregador e os dois jogos de chaves. Para quem procura um Ferrari para usar, e não só para guardar, este é o equilíbrio certo entre uso e coleção."
+    ],
+    "features": [
+      "Pintura Rosso Corsa",
+      "Interior em couro bege",
+      "Pinças de freio amarelas",
+      "Freios carbono-cerâmicos",
+      "Suspensão adaptativa SCM",
+      "Diferencial eletrônico E-Diff",
+      "Manettino de condução",
+      "Bancos esportivos elétricos",
+      "Sensor de elevação do nariz",
+      "Escapamento esportivo",
+      "Rodas forjadas de 20 polegadas",
+      "Cobertura veicular incluída"
+    ],
+    "warranty": "12 meses de garantia Vértice"
+  },
+  {
+    "id": "rs6",
+    "slug": "audi-rs6-avant-2023",
+    "brand": "Audi",
+    "model": "RS6 Avant",
+    "version": "4.0 TFSI V8 Quattro",
+    "year": 2023,
+    "modelYear": 2023,
+    "price": 899900,
+    "km": 16700,
+    "body": "Avant",
+    "fuel": "Gasolina",
+    "transmission": "Automático",
+    "drivetrain": "Integral",
+    "color": "Preto Mito",
+    "engine": "4.0 V8 biturbo",
+    "power": 600,
+    "torque": 81.6,
+    "acceleration": 3.6,
+    "topSpeed": 305,
+    "doors": 5,
+    "seats": 5,
+    "images": [
+      {
+        "base": "rs6-1",
+        "alt": "Audi RS6 Avant preto em uma rua com prédios ao fundo"
+      },
+      {
+        "base": "rs6-2",
+        "alt": "Detalhe do farol do Audi RS6"
+      }
+    ],
+    "badges": ["Recém-chegado"],
+    "featured": false,
+    "arrival": "2026-11-21",
+    "summary": "600 cv, 565 litros de porta-malas e suspensão pneumática. A perua que resolve o dilema entre família e pista.",
+    "description": [
+      "O RS6 Avant é a resposta para quem precisa de espaço e não quer abrir mão de 600 cv. Este 2023 tem 16.700 km, único dono, e veio com o pacote Dynamic Plus, escapamento esportivo RS e bancos esportivos com ventilação. A pintura preta está original, sem envelopamento.",
+      "A revisão dos 20 mil km foi feita em outubro e os freios foram trocados na mesma ocasião. O porta-malas de 565 litros e o conforto da suspensão pneumática fazem dele um carro de família que passa dos 300 km/h. Aceitamos troca por SUV ou sedã."
+    ],
+    "features": [
+      "Pacote Dynamic Plus",
+      "Suspensão pneumática adaptativa",
+      "Escapamento esportivo RS",
+      "Bancos esportivos ventilados",
+      "Faróis Matrix LED",
+      "Som Bang & Olufsen",
+      "Head-up display",
+      "Eixo traseiro direcional",
+      "Porta-malas de 565 litros",
+      "Barras de teto originais",
+      "Rodas de 22 polegadas",
+      "Assistente de condução adaptativo"
+    ],
+    "warranty": "12 meses de garantia Vértice"
+  },
+  {
+    "id": "m5",
+    "slug": "bmw-m5-competition-2022",
+    "brand": "BMW",
+    "model": "M5 Competition",
+    "version": "4.4 V8 Biturbo",
+    "year": 2022,
+    "modelYear": 2022,
+    "price": 649900,
+    "km": 24800,
+    "body": "Sedã",
+    "fuel": "Gasolina",
+    "transmission": "Automático",
+    "drivetrain": "Integral",
+    "color": "Cinza Brooklyn",
+    "engine": "4.4 V8 biturbo",
+    "power": 625,
+    "torque": 76.5,
+    "acceleration": 3.3,
+    "topSpeed": 305,
+    "doors": 4,
+    "seats": 5,
+    "images": [
+      {
+        "base": "m5-1",
+        "alt": "BMW M5 Competition cinza em uma rua com palmeiras"
+      }
+    ],
+    "badges": [],
+    "featured": false,
+    "arrival": "2026-10-28",
+    "summary": "625 cv em um sedã que leva quatro adultos sem perder a compostura. Revisões em dia e pneus Michelin novos.",
+    "description": [
+      "Este M5 Competition 2022 é a geração F90, com 625 cv, tração integral M xDrive e a possibilidade de mandar 100% do torque para o eixo traseiro. O carro está com 24.800 km, dois donos e revisões em dia na BMW. A pintura Cinza Brooklyn é original e o interior preto está conservado.",
+      "Os pneus são Michelin Pilot Sport 4S, com boa vida útil. O pacote M Driver inclui bancos esportivos, teto de carbono e escapamento esportivo. É um sedã que faz 0 a 100 em 3,3 s e ainda leva quatro adultos com conforto."
+    ],
+    "features": [
+      "Pacote M Driver",
+      "Teto em fibra de carbono",
+      "Bancos esportivos M",
+      "Escapamento esportivo M",
+      "Suspensão adaptativa M",
+      "M xDrive com modo 2WD",
+      "Head-up display M",
+      "Som Bowers & Wilkins",
+      "Bancos ventilados",
+      "Câmera 360 graus",
+      "Rodas M de 20 polegadas",
+      "Pneus Michelin Pilot Sport 4S"
+    ],
+    "warranty": "12 meses de garantia Vértice"
+  },
+  {
+    "id": "challenger",
+    "slug": "dodge-challenger-srt-hellcat-2021",
+    "brand": "Dodge",
+    "model": "Challenger SRT Hellcat",
+    "version": "6.2 V8 Supercharged",
+    "year": 2021,
+    "modelYear": 2021,
+    "price": 699900,
+    "km": 19500,
+    "body": "Cupê",
+    "fuel": "Gasolina",
+    "transmission": "Automático",
+    "drivetrain": "Traseira",
+    "color": "Preto Pitch Black",
+    "engine": "6.2 V8 supercharged",
+    "power": 717,
+    "torque": 89.4,
+    "acceleration": 3.6,
+    "topSpeed": 328,
+    "doors": 2,
+    "seats": 5,
+    "images": [
+      {
+        "base": "challenger-1",
+        "alt": "Dodge Challenger preto em uma garagem industrial com luz vermelha"
+      }
+    ],
+    "badges": ["Última unidade"],
+    "featured": false,
+    "arrival": "2026-11-01",
+    "summary": "717 cv, tração traseira e nenhuma desculpa. Um muscle car dos últimos, com histórico e sem modificações.",
+    "description": [
+      "O Challenger Hellcat não pede desculpas: V8 supercharged de 717 cv, tração traseira e um som que não tenta ser discreto. Este 2021 tem 19.500 km, segundo dono e está com a pintura preta original. O interior em couro preto está sem desgaste.",
+      "A revisão foi feita em setembro, com troca de óleo e verificação do supercharger. O carro está com escapamento original e nunca foi usado em pista. Para quem quer um muscle car de verdade, sem plásticos e sem modismos, é uma das últimas chances de comprar um exemplar praticamente de fábrica."
+    ],
+    "features": [
+      "Motor 6.2 V8 supercharged",
+      "Bancos esportivos em couro",
+      "Som Harman Kardon",
+      "Suspensão adaptativa Bilstein",
+      "Freios Brembo de alta performance",
+      "Diferencial de deslizamento limitado",
+      "Modo de condução SRT",
+      "Escapamento original",
+      "Rodas de 20 polegadas",
+      "Câmera de ré",
+      "Controle de largada",
+      "Pintura Pitch Black original"
+    ],
+    "warranty": "12 meses de garantia Vértice"
+  },
+  {
+    "id": "gt-r",
+    "slug": "nissan-gt-r-premium-2019",
+    "brand": "Nissan",
+    "model": "GT-R Premium",
+    "version": "3.8 V6 Biturbo",
+    "year": 2019,
+    "modelYear": 2019,
+    "price": 589900,
+    "km": 32400,
+    "body": "Cupê",
+    "fuel": "Gasolina",
+    "transmission": "Automático de dupla embreagem",
+    "drivetrain": "Integral",
+    "color": "Branco Pearl",
+    "engine": "3.8 V6 biturbo",
+    "power": 570,
+    "torque": 64.5,
+    "acceleration": 2.9,
+    "topSpeed": 315,
+    "doors": 2,
+    "seats": 4,
+    "images": [
+      {
+        "base": "gt-r-1",
+        "alt": "Nissan GT-R branco em uma estrada ao pôr do sol"
+      }
+    ],
+    "badges": [],
+    "featured": false,
+    "arrival": "2026-10-18",
+    "summary": "Godzilla sem remap e com histórico. 570 cv, tração integral e a confiabilidade que poucos esportivos têm.",
+    "description": [
+      "O GT-R é chamado de Godzilla por um motivo. Este Premium 2019 tem 32.400 km, dois donos e está com a pintura Branco Pearl original. O motor VR38DETT foi mantido de fábrica, sem remap, e as revisões estão documentadas. O câmbio de dupla embreagem foi revisado recentemente.",
+      "Os pneus são novos e os freios têm boa vida útil. O carro está com escapamento original, rodas de 20 polegadas sem ralados e interior preto conservado. É um carro para quem quer performance japonesa sem abrir mão de confiabilidade."
+    ],
+    "features": [
+      "Motor VR38DETT original",
+      "Tração integral ATTESA E-TS",
+      "Câmbio de dupla embreagem revisado",
+      "Freios Brembo",
+      "Suspensão Bilstein",
+      "Bancos esportivos em couro",
+      "Som Bose",
+      "Câmera de ré",
+      "Rodas de 20 polegadas",
+      "Escapamento original",
+      "Pneus novos",
+      "Pintura Branco Pearl original"
+    ],
+    "warranty": "12 meses de garantia Vértice"
+  }
+]
