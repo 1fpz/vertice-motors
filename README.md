@@ -13,7 +13,7 @@
 
 <p align="center">
   <strong>Curadoria de carros de performance e coleção em São Paulo.</strong><br />
-  Site institucional e catálogo interativo, construído como produto real — não como protótipo.
+  Site institucional e catálogo interativo, construído como produto real, não como protótipo.
 </p>
 
 <p align="center">
@@ -32,7 +32,7 @@
 
 A **Vértice Motors** é uma marca fictícia de curadoria de carros de performance criada para demonstrar como um site de concessionária premium pode ser: editorial, rápido, acessível e funcional de ponta a ponta.
 
-O projeto cobre a jornada completa de um cliente — descoberta, comparação, simulação, contato e avaliação do usado — com identidade visual própria, conteúdo em português e integração real com WhatsApp. Todos os fluxos funcionam: não há botões decorativos.
+O projeto cobre a jornada completa de um cliente — descoberta, comparação, simulação, contato e avaliação do usado com identidade visual própria, conteúdo em português e integração real com WhatsApp. Todos os fluxos funcionam: não há botões decorativos.
 
 > **Demonstração:** marca, acervo, preços, depoimentos e dados institucionais são fictícios. Antes de publicar, substitua o número de WhatsApp placeholder em `VITE_WHATSAPP_NUMBER`.
 
