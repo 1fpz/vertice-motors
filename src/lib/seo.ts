@@ -42,7 +42,13 @@ export function usePageMeta({
 
   useEffect(() => {
     const fullTitle = title.includes(SITE.name) ? title : `${title} · ${SITE.name}`
-    const canonicalPath = path ?? window.location.pathname
+    const basePath = import.meta.env.BASE_URL.replace(/\/$/, '')
+    const currentPath = window.location.pathname
+    const canonicalPath =
+      path ??
+      (basePath && currentPath.startsWith(basePath)
+        ? currentPath.slice(basePath.length) || '/'
+        : currentPath)
     const canonicalUrl = `${SITE.url}${canonicalPath === '/' ? '/' : canonicalPath}`
     const imageUrl = image
       ? image.startsWith('http')
